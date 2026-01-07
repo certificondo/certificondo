@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificondo - Envio de Documentos para Cartório</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <img src="logo.png" alt="Certificondo Logo" class="logo-image">
+            </div>
+            <p class="subtitle">Sistema de Envio de Documentos de Condomínio ao Cartório</p>
+        </header>
+
+        <main class="main-content">
+            <section class="upload-section">
+                <h2>Adicionar Documentos</h2>
+                
+                <form id="documentForm" class="document-form">
+                    <div class="form-group">
+                        <label for="condominioNome">Nome do Condomínio</label>
+                        <input type="text" id="condominioNome" required placeholder="Digite o nome do condomínio">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dataDocumento">Data da Assembleia</label>
+                        <input type="date" id="dataDocumento" required>
+                    </div>
+
+                    <div class="documents-upload-grid">
+                        <div class="upload-card">
+                            <div class="upload-card-header">
+                                <h3>EDITAL</h3>
+                            </div>
+                            <div class="form-group file-upload-group">
+                                <label for="arquivoEdital" class="file-upload-label-card">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="17 8 12 3 7 8"/>
+                                        <line x1="12" y1="3" x2="12" y2="15"/>
+                                    </svg>
+                                    <span id="labelEdital">Selecionar Arquivo</span>
+                                </label>
+                                <input type="file" id="arquivoEdital" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" data-tipo="EDITAL">
+                            </div>
+                        </div>
+
+                        <div class="upload-card">
+                            <div class="upload-card-header">
+                                <h3>ATA</h3>
+                            </div>
+                            <div class="form-group file-upload-group">
+                                <label for="arquivoAta" class="file-upload-label-card">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="17 8 12 3 7 8"/>
+                                        <line x1="12" y1="3" x2="12" y2="15"/>
+                                    </svg>
+                                    <span id="labelAta">Selecionar Arquivo</span>
+                                </label>
+                                <input type="file" id="arquivoAta" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" data-tipo="ATA">
+                            </div>
+                        </div>
+
+                        <div class="upload-card">
+                            <div class="upload-card-header">
+                                <h3>Lista de Presença</h3>
+                            </div>
+                            <div class="form-group file-upload-group">
+                                <label for="arquivoListaPresenca" class="file-upload-label-card">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="17 8 12 3 7 8"/>
+                                        <line x1="12" y1="3" x2="12" y2="15"/>
+                                    </svg>
+                                    <span id="labelListaPresenca">Selecionar Arquivo</span>
+                                </label>
+                                <input type="file" id="arquivoListaPresenca" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" data-tipo="LISTA_PRESENCA">
+                            </div>
+                        </div>
+
+                        <div class="upload-card">
+                            <div class="upload-card-header">
+                                <h3>Protocolo de Assinaturas</h3>
+                            </div>
+                            <div class="form-group file-upload-group">
+                                <label for="arquivoProtocolo" class="file-upload-label-card">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="17 8 12 3 7 8"/>
+                                        <line x1="12" y1="3" x2="12" y2="15"/>
+                                    </svg>
+                                    <span id="labelProtocolo">Selecionar Arquivo</span>
+                                </label>
+                                <input type="file" id="arquivoProtocolo" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" data-tipo="PROTOCOLO_ASSINATURA">
+                            </div>
+                        </div>
+
+                        <div class="upload-card">
+                            <div class="upload-card-header">
+                                <h3>Outros Documentos</h3>
+                            </div>
+                            <div class="form-group file-upload-group">
+                                <label for="arquivoOutros" class="file-upload-label-card">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                        <polyline points="17 8 12 3 7 8"/>
+                                        <line x1="12" y1="3" x2="12" y2="15"/>
+                                    </svg>
+                                    <span id="labelOutros">Selecionar Arquivo</span>
+                                </label>
+                                <input type="file" id="arquivoOutros" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" data-tipo="OUTROS">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="observacoes">Observações</label>
+                        <textarea id="observacoes" rows="3" placeholder="Informações adicionais (opcional)"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Adicionar Documentos</button>
+                </form>
+            </section>
+
+            <section class="documents-section">
+                <div class="section-header">
+                    <h2>Documentos Adicionados</h2>
+                    <span id="documentCount" class="document-count">0 documentos</span>
+                </div>
+                
+                <div class="tabs">
+                    <button class="tab-button active" data-tab="TODOS">
+                        Todos
+                        <span class="tab-badge" id="badge-TODOS">0</span>
+                    </button>
+                    <button class="tab-button" data-tab="EDITAL">
+                        EDITAL
+                        <span class="tab-badge" id="badge-EDITAL">0</span>
+                    </button>
+                    <button class="tab-button" data-tab="ATA">
+                        ATA
+                        <span class="tab-badge" id="badge-ATA">0</span>
+                    </button>
+                    <button class="tab-button" data-tab="LISTA_PRESENCA">
+                        Lista de Presença
+                        <span class="tab-badge" id="badge-LISTA_PRESENCA">0</span>
+                    </button>
+                    <button class="tab-button" data-tab="PROTOCOLO_ASSINATURA">
+                        Protocolos
+                        <span class="tab-badge" id="badge-PROTOCOLO_ASSINATURA">0</span>
+                    </button>
+                    <button class="tab-button" data-tab="OUTROS">
+                        Outros
+                        <span class="tab-badge" id="badge-OUTROS">0</span>
+                    </button>
+                </div>
+
+                <div class="tab-content">
+                    <div id="documentsList" class="documents-list">
+                        <div class="empty-state">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                            </svg>
+                            <p>Nenhum documento adicionado</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="submit-section" id="submitSection" style="display: none;">
+                <div class="submit-form">
+                    <h2>Enviar ao Cartório</h2>
+                    
+                    <form id="cartorioForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cartorioNome">Nome do Cartório</label>
+                                <input type="text" id="cartorioNome" required placeholder="Ex: Cartório de Registro Civil">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="cartorioEmail">Email do Cartório</label>
+                                <input type="email" id="cartorioEmail" required placeholder="contato@cartorio.com.br">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="solicitante">Solicitante</label>
+                            <input type="text" id="solicitante" required placeholder="Nome do síndico ou responsável">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emailSolicitante">Email do Solicitante (para notificações)</label>
+                            <input type="email" id="emailSolicitante" required placeholder="email@exemplo.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensagemAdicional">Mensagem Adicional</label>
+                            <textarea id="mensagemAdicional" rows="4" placeholder="Informações complementares para o cartório (opcional)"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-success">Enviar ao Cartório</button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="admin-section" id="adminSection" style="display: none;">
+                <div class="admin-header">
+                    <h2>Área Administrativa - Devolutivas</h2>
+                    <button class="btn-toggle-admin" onclick="toggleAdminView()">
+                        <span id="adminToggleText">Ver Envios Pendentes</span>
+                    </button>
+                </div>
+                
+                <div id="enviosList" class="envios-list">
+                    <div class="empty-state">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                        <p>Nenhum envio registrado</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-icon success">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="20 6 9 17 4 12"/>
+                </svg>
+            </div>
+            <h3 id="modalTitle">Sucesso!</h3>
+            <p id="modalMessage">Operação realizada com sucesso.</p>
+            <button onclick="closeModal()" class="btn-primary">Fechar</button>
+        </div>
+    </div>
+
+    <div id="devolutivaModal" class="modal">
+        <div class="modal-content modal-devolutiva">
+            <h3>Registrar Devolutiva</h3>
+            <form id="devolutivaForm">
+                <input type="hidden" id="envioId">
+                
+                <div class="form-group">
+                    <label for="statusRegistro">Status do Registro</label>
+                    <select id="statusRegistro" required>
+                        <option value="">Selecione o status</option>
+                        <option value="registrado">Documentos Registrados com Sucesso</option>
+                        <option value="pendente">Pendente de Correção</option>
+                        <option value="devolvido">Devolvido com Observações</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="numeroRegistro">Número do Registro (se aplicável)</label>
+                    <input type="text" id="numeroRegistro" placeholder="Ex: 12345/2026">
+                </div>
+
+                <div class="form-group">
+                    <label for="observacoesDevolutiva">Observações / Devolutiva</label>
+                    <textarea id="observacoesDevolutiva" rows="5" required placeholder="Descreva o status, pendências ou confirmação do registro..."></textarea>
+                </div>
+
+                <div class="form-group file-upload-group">
+                    <label for="arquivosRegistrados" class="file-upload-label-card">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="17 8 12 3 7 8"/>
+                            <line x1="12" y1="3" x2="12" y2="15"/>
+                        </svg>
+                        <span id="labelArquivosRegistrados">Anexar Documentos Registrados (opcional)</span>
+                    </label>
+                    <input type="file" id="arquivosRegistrados" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" multiple>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="button" onclick="closeDevolutivaModal()" class="btn-secondary">Cancelar</button>
+                    <button type="submit" class="btn-success">Enviar Devolutiva (Email será enviado)</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

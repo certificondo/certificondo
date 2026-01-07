@@ -1,0 +1,104 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║             GUIA COMPLETO - PUBLICAR NO GITHUB PAGES                  ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+📝 ETAPA 1: CRIAR REPOSITÓRIO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Acesse: https://github.com/new
+   (A página já foi aberta no seu navegador)
+
+2. Preencha o formulário:
+   
+   Repository name*: certificondo
+   
+   Description: Sistema de Envio de Documentos de Condomínio ao Cartório
+   
+   ○ Public  (marque esta opção)
+   ○ Private
+   
+   ☑ Add a README file
+   
+3. Clique no botão verde "Create repository"
+
+
+📤 ETAPA 2: FAZER UPLOAD DOS ARQUIVOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Após criar o repositório, você verá uma página com arquivos
+
+2. Clique no botão "Add file" → "Upload files"
+
+3. Arraste estes 4 arquivos da pasta aberta:
+   ✓ index.html
+   ✓ app.js
+   ✓ styles.css
+   ✓ logo.png
+
+4. No campo de commit (embaixo), escreva:
+   "Adicionar aplicativo Certificondo"
+
+5. Clique no botão verde "Commit changes"
+
+
+⚙️ ETAPA 3: ATIVAR GITHUB PAGES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. No seu repositório, clique em "Settings" (configurações)
+
+2. No menu lateral esquerdo, clique em "Pages"
+
+3. Em "Source", selecione:
+   Branch: main
+   Folder: / (root)
+
+4. Clique em "Save"
+
+5. Aguarde 1-2 minutos
+
+6. Atualize a página
+
+7. Você verá uma mensagem verde com o link:
+   "Your site is live at https://SEU-USUARIO.github.io/certificondo"
+
+
+🎉 ETAPA 4: TESTAR E COMPARTILHAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Clique no link para testar o aplicativo
+✓ Copie o link
+✓ Compartilhe com quem quiser!
+
+Exemplo de link final:
+https://seu-usuario.github.io/certificondo
+
+
+💡 DICAS IMPORTANTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• O site fica online 24/7 gratuitamente
+• Funciona em qualquer dispositivo
+• Você pode atualizar os arquivos a qualquer momento
+• O link nunca expira
+• Totalmente profissional
+
+
+❓ PROBLEMAS COMUNS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problema: Página 404 (não encontrada)
+Solução: Aguarde 2-3 minutos e atualize. GitHub Pages demora um pouco.
+
+Problema: Arquivos não aparecem
+Solução: Certifique-se de fazer upload de todos os 4 arquivos.
+
+Problema: Logo não aparece
+Solução: Verifique se o arquivo logo.png foi enviado junto com os outros.
+
+
+═══════════════════════════════════════════════════════════════════════════
+Depois de publicado, seu link ficará assim:
+https://SEU-USUARIO.github.io/certificondo
+
+Qualquer pessoa pode acessar esse link e usar o aplicativo!
+═══════════════════════════════════════════════════════════════════════════
